@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 - 🌱 I'm new to GitHub since late 2024  
   
 
-- 📑 I’m currently learning Spring Framework and frontend skills  
+- 📑 I’m currently learning AI Agent and frontend skills  
   
 
 - 🎤 I'm interested in coding, psycology, music...  
@@ -66,6 +66,8 @@ Here are some ideas to get you started:
 <a href="https://jquery.com/" target="_blank"><img style="margin: 15px" src="https://profilinator.rishav.dev/skills-assets/jquery.png" alt="jQuery" height="50" /></a>  
 <a href="https://www.rabbitmq.com/" target="_blank"><img style="margin: 15px" src="https://profilinator.rishav.dev/skills-assets/rabbitmq-icon.svg" alt="RabbitMQ" height="50" /></a>  
 <a href="https://www.elastic.co/" target="_blank"><img style="margin: 15px" src="https://profilinator.rishav.dev/skills-assets/elasticsearch.png" alt="ElasticSearch" height="50" /></a>  
+<a href="https://www.influxdata.com/" target="_blank"><img style="margin: 15px" src="https://profilinator.rishav.dev/skills-assets/influxdb.svg" alt="InfluxDB" height="50" /></a>  
+
 </div>
 
 </td><td valign="top" width="33%">
@@ -77,6 +79,8 @@ Here are some ideas to get you started:
 <a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a>  
 <a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="50" /></a>  
 <a href="https://www.docker.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/docker-original-wordmark.svg" alt="Docker" height="50" /></a>  
+<a href="https://about.gitlab.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/gitlab.svg" alt="Docker" height="50" /></a>  
+
 </div>  
 
 
