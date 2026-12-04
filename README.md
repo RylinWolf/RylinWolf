@@ -67,8 +67,8 @@
 ### GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=RylinWolf&show_icons=true&hide_border=true&theme=default&include_all_commits=true&rank_icon=github" height="160" alt="GitHub stats" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=RylinWolf&layout=compact&hide_border=true&theme=default&langs_count=8" height="160" alt="Top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=RylinWolf&show_icons=true&hide_border=true&theme=default&include_all_commits=true&rank_icon=github" height="160" alt="GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=RylinWolf&layout=compact&hide_border=true&theme=default&langs_count=8" height="160" alt="Top languages" />
 </div>
 
 ---
